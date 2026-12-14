@@ -13,7 +13,7 @@ export default function About() {
           </h2>
           <div className="space-y-5 text-lg text-muted-foreground md:pt-3">
             <p>
-              {BRAND_SHORT} is a one-person web studio on the Gold Coast. I'm a software
+              {BRAND_SHORT} is a one-person studio on the Gold Coast. I'm a software
               engineer with six years of international experience across
               Australia and Canada, building software used by hundreds of
               thousands of people at Entain, Woolworths and Syndio.

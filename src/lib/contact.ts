@@ -1,5 +1,5 @@
-export const BRAND = "Morning Swell";
-export const BRAND_SHORT = "Morning Swell";
+export const BRAND = "Tide Studio";
+export const BRAND_SHORT = "Tide Studio";
 
 export const EMAIL = "108.arnav@gmail.com";
 export const PHONE_DISPLAY = "0424 182 363";

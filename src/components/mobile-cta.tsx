@@ -38,7 +38,7 @@ export default function MobileCta() {
             <a
               href={`tel:${PHONE_TEL}`}
               className="btn-line px-4"
-              aria-label="Call Morning Swell"
+              aria-label="Call Tide Studio"
             >
               <Phone className="h-5 w-5" />
             </a>
