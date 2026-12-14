@@ -51,11 +51,17 @@ function QuoteForm() {
       const res = await fetch("https://api.web3forms.com/submit", {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
+        // Only forward known fields, and set our own keys last so form input can't override them.
         body: JSON.stringify({
+          name: data.name,
+          business: data.business,
+          contact: data.contact,
+          need: data.need,
+          message: data.message,
+          botcheck: data.botcheck,
           access_key: WEB3FORMS_KEY,
           subject: `${data.need}: ${data.business || data.name}`,
           from_name: BRAND,
-          ...data,
         }),
       });
       const json = await res.json();
