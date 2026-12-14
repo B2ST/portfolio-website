@@ -1,141 +1,116 @@
-import { motion } from "framer-motion";
-import { Button } from "./ui/button";
-import { Menu, Moon, Sun, SunMoon, X } from "lucide-react";
-import { useState, useEffect } from "react";
-import { useTheme } from "@/components/theme-provider";
+import { AnimatePresence, motion } from "framer-motion";
+import { Menu, X } from "lucide-react";
+import { useEffect, useState } from "react";
+import { QUOTE_HREF } from "@/lib/contact";
+
+const LINKS = [
+  { id: "services", label: "Services" },
+  { id: "experience", label: "Experience" },
+  { id: "skills", label: "Skills" },
+  { id: "contact", label: "Contact" },
+];
 
 export default function NavMenu() {
-  const [isOpen, setIsOpen] = useState(false);
-  const { theme, setTheme } = useTheme();
-  const [isMounted, setIsMounted] = useState(false);
+  const [open, setOpen] = useState(false);
+  const [active, setActive] = useState<string | null>(null);
+  const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
-    setIsMounted(true);
+    const onScroll = () => setScrolled(window.scrollY > 8);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) setActive(e.target.id);
+        });
+      },
+      { rootMargin: "-45% 0px -50% 0px" }
+    );
+    ["home", ...LINKS.map((l) => l.id)].forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) observer.observe(el);
+    });
+
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      observer.disconnect();
+    };
   }, []);
 
-  const scrollToSection = (id: string) => {
-    setIsOpen(false); // Close menu first
-
-    setTimeout(() => {
-      const element = document.getElementById(id);
-      if (element) {
-        requestAnimationFrame(() => {
-          element.scrollIntoView({ behavior: "smooth", block: "start" });
-        });
-      }
-    }, 0);
-  };
-
-  const menuItems = ["home", "skills", "experience", "contact"];
-
   return (
-    <motion.nav
-      className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-sm border-b"
-      initial={{ y: -100 }}
-      animate={{ y: 0 }}
-      transition={{ duration: 0.5 }}
+    <header
+      className={`fixed inset-x-0 top-0 z-50 bg-background/90 backdrop-blur-md transition-shadow duration-200 ${
+        scrolled ? "shadow-[0_1px_0_hsl(var(--border))]" : ""
+      }`}
     >
-      <div className="container mx-auto px-4 py-3 flex justify-between items-center">
-        <motion.button
-          onClick={() => scrollToSection("home")}
-          className="font-bold relative bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 bg-clip-text text-transparent whitespace-nowrap leading-none pb-1"
-          whileHover={{ scale: 1.05 }}
-        >
+      <nav className="wrap flex h-16 items-center justify-between">
+        <a href="#home" className="text-lg font-semibold tracking-tight">
           Arnav Singh
-        </motion.button>
+        </a>
 
-        {/* Desktop Menu */}
-        <div className="hidden md:flex items-center space-x-4">
-          {menuItems.map((section) => (
-            <Button
-              key={section}
-              variant="ghost"
-              onClick={() => scrollToSection(section)}
-              className="capitalize"
+        <div className="hidden items-center gap-1 md:flex">
+          {LINKS.map((l) => (
+            <a
+              key={l.id}
+              href={`#${l.id}`}
+              className="relative px-3 py-2 text-[0.95rem] text-muted-foreground transition-colors hover:text-foreground"
             >
-              {section}
-            </Button>
-          ))}
-          {isMounted && (
-            <Button
-              variant="ghost"
-              size="icon"
-              onClick={() => {
-                if (theme === "dark") {
-                  setTheme("light");
-                } else if (theme === "light") {
-                  setTheme("system");
-                } else {
-                  setTheme("dark");
-                }
-              }}
-            >
-              {theme === "dark" ? (
-                <Sun className="h-5 w-5" />
-              ) : theme === "light" ? (
-                <Moon className="h-5 w-5" />
-              ) : (
-                <SunMoon className="h-5 w-5" />
+              {active === l.id && (
+                <motion.span
+                  layoutId="nav-active"
+                  className="absolute inset-x-3 -bottom-0.5 h-[3px] rounded-full bg-accent"
+                  transition={{ type: "spring", stiffness: 500, damping: 40 }}
+                />
               )}
-            </Button>
-          )}
+              <span className={active === l.id ? "text-foreground" : ""}>
+                {l.label}
+              </span>
+            </a>
+          ))}
+          <a href={QUOTE_HREF} className="btn-solid ml-3 py-2 text-[0.95rem]">
+            Get a quote
+          </a>
         </div>
 
-        {/* Mobile Menu Toggle */}
-        <div className="md:hidden flex items-center space-x-2">
-          {isMounted && (
-            <Button
-              variant="ghost"
-              size="icon"
-              onClick={() => {
-                if (theme === "dark") {
-                  setTheme("light");
-                } else if (theme === "light") {
-                  setTheme("system");
-                } else {
-                  setTheme("dark");
-                }
-              }}
-            >
-              {theme === "dark" ? (
-                <Sun className="h-5 w-5" />
-              ) : theme === "light" ? (
-                <Moon className="h-5 w-5" />
-              ) : (
-                <SunMoon className="h-5 w-5" />
-              )}
-            </Button>
-          )}
-          <Button
-            variant="ghost"
-            size="icon"
-            onClick={() => setIsOpen(!isOpen)}
+        <button
+          className="-mr-2 p-2 md:hidden"
+          onClick={() => setOpen((o) => !o)}
+          aria-label={open ? "Close menu" : "Open menu"}
+          aria-expanded={open}
+        >
+          {open ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+        </button>
+      </nav>
+
+      <AnimatePresence>
+        {open && (
+          <motion.div
+            className="overflow-hidden border-b bg-background md:hidden"
+            initial={{ height: 0 }}
+            animate={{ height: "auto" }}
+            exit={{ height: 0 }}
+            transition={{ duration: 0.25, ease: [0.2, 0, 0, 1] }}
           >
-            {isOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
-          </Button>
-        </div>
-      </div>
-
-      {/* Mobile Menu */}
-      <motion.div
-        className={`md:hidden ${isOpen ? "block" : "hidden"}`}
-        initial={{ opacity: 0, height: 0 }}
-        animate={{ opacity: isOpen ? 1 : 0, height: isOpen ? "auto" : 0 }}
-        transition={{ duration: 0.2 }}
-      >
-        <div className="px-4 py-2 space-y-2 bg-background/95 backdrop-blur-sm border-b">
-          {menuItems.map((section) => (
-            <Button
-              key={section}
-              variant="ghost"
-              onClick={() => scrollToSection(section)}
-              className="w-full justify-start capitalize"
-            >
-              {section}
-            </Button>
-          ))}
-        </div>
-      </motion.div>
-    </motion.nav>
+            <div className="wrap flex flex-col pb-6 pt-2">
+              {LINKS.map((l) => (
+                <a
+                  key={l.id}
+                  href={`#${l.id}`}
+                  onClick={() => setOpen(false)}
+                  className="border-b py-4 text-xl"
+                >
+                  {l.label}
+                </a>
+              ))}
+              <a href={QUOTE_HREF} className="btn-solid mt-6">
+                Get a quote
+              </a>
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </header>
   );
 }

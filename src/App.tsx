@@ -1,13 +1,13 @@
-import Home from "./home";
-import { ThemeProvider } from "@/components/theme-provider";
+import { MotionConfig } from "framer-motion";
 import { Analytics } from "@vercel/analytics/react";
+import Home from "./home";
 
 function App() {
   return (
-    <ThemeProvider defaultTheme="dark" storageKey="vite-ui-theme">
-      {Home()}
+    <MotionConfig reducedMotion="user">
+      <Home />
       <Analytics />
-    </ThemeProvider>
+    </MotionConfig>
   );
 }
 

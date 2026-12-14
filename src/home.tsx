@@ -1,21 +1,25 @@
 import NavMenu from "./components/nav-menu";
 import HeroSection from "./components/hero-section";
-import SkillsSection from "./components/skills-section";
+import ServicesSection from "./components/services-section";
 import ExperienceSection from "./components/experience-section";
-import ResearchSection from "./components/research-section";
+import SkillsSection from "./components/skills-section";
 import ContactSection from "./components/contact-section";
+import FaqSection from "./components/faq-section";
+import MobileCta from "./components/mobile-cta";
 
 export default function Home() {
   return (
     <>
       <NavMenu />
-      <main className="pt-16">
+      <main>
         <HeroSection />
-        <SkillsSection />
+        <ServicesSection />
+        <FaqSection />
         <ExperienceSection />
-        <ResearchSection />
+        <SkillsSection />
         <ContactSection />
       </main>
+      <MobileCta />
     </>
   );
 }
