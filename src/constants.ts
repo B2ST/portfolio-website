@@ -1,4 +1,4 @@
-// Prices and copy for Saltline Studio. Change prices here only.
+// Prices and copy for Tide Studio. Change prices here only.
 export const PLANS = [
   {
     name: "Starter",
