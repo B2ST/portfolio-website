@@ -3,7 +3,6 @@ export const PLANS = [
   {
     name: "Starter",
     price: "$1,100",
-    founding: "$890",
     blurb: "A one-page site that helps customers find you, trust you and get in touch.",
     features: [
       "One page, designed for phones first",
@@ -17,7 +16,6 @@ export const PLANS = [
   {
     name: "Business",
     price: "$2,200",
-    founding: "$1,790",
     blurb: "A full site for businesses that want to look established and win more enquiries.",
     features: [
       "Up to 5 pages",
@@ -31,13 +29,12 @@ export const PLANS = [
   {
     name: "Custom",
     price: "$3,500",
-    founding: null,
     blurb: "For when you need more than a website: ordering, bookings or connecting your tools.",
     features: [
       "Online ordering or booking systems",
       "Connect Square, Xero, Fresha and more",
       "Automate the admin that eats your week",
-      "Built by a software engineer",
+      "Built to grow with your business",
       "Timeline quoted up front"
     ],
     highlight: false
@@ -59,9 +56,6 @@ export const CARE = [
 
 export const MONTHLY =
   "Rather not pay upfront? Get a one-page site for $89 a month or up to five pages for $169 a month, with Care included. Minimum 12 months, then keep going or buy it outright for $500.";
-
-export const FOUNDING =
-  "Founding client rate: my first five clients save on Starter and Business in exchange for a short testimonial.";
 
 export const ADDONS = [
   { name: "Extra page", price: "$150" },

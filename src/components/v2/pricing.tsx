@@ -1,5 +1,5 @@
 import { Check } from "lucide-react";
-import { ADDONS, CARE, FOUNDING, MONTHLY, PLANS } from "../../constants";
+import { ADDONS, CARE, MONTHLY, PLANS } from "../../constants";
 import { QUOTE_HREF } from "@/lib/contact";
 
 export default function Pricing() {
@@ -33,7 +33,7 @@ export default function Pricing() {
                 From <span className="text-4xl font-semibold tracking-tight">{p.price}</span>
               </p>
               <p className="mt-1 h-5 text-sm text-muted-foreground">
-                {p.founding ? `${p.founding} for founding clients` : "Quoted for your project"}
+                {p.name === "Custom" ? "Quoted for your project" : "Fixed price, no surprises"}
               </p>
               <a
                 href={QUOTE_HREF}
@@ -53,9 +53,6 @@ export default function Pricing() {
           ))}
         </div>
 
-        <p className="mx-auto mt-8 max-w-2xl text-center text-muted-foreground">
-          {FOUNDING}
-        </p>
 
         <div className="mt-16 grid gap-4 md:grid-cols-2 md:gap-5">
           <div className="tile bg-white p-8 md:p-10">
