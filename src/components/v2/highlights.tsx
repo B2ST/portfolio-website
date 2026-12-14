@@ -30,12 +30,12 @@ function Statement() {
 
   return (
     <div ref={ref} className="mx-auto max-w-4xl">
-      <p className="text-[clamp(1.75rem,4.2vw,3.25rem)] font-semibold leading-[1.12] tracking-[-0.03em]">
+      <h2 className="text-[clamp(1.75rem,4.2vw,3.25rem)] font-semibold leading-[1.12] tracking-[-0.03em]">
         Most people find a local business on their phone, in a few seconds.{" "}
         <span className="text-muted-foreground">
           Your website has that long to make them call, book or walk in.
         </span>
-      </p>
+      </h2>
       <div className="mt-12 flex items-center gap-5" aria-hidden="true">
         <motion.span className="w-16 text-2xl font-semibold tabular-nums tracking-tight">
           {label}

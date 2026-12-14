@@ -81,6 +81,18 @@ export const STEPS = [
 
 export const FAQ = [
   {
+    q: "How much does a website cost on the Gold Coast?",
+    a: "With Tide Studio, a one-page website starts at $1,100 and a site of up to five pages starts at $2,200, both as fixed prices. Custom work like online ordering or booking systems starts at $3,500. You can also pay monthly instead: $89 a month for a one-page site or $169 a month for up to five pages, with hosting and care included."
+  },
+  {
+    q: "How long does it take to build a website?",
+    a: "A one-page site is usually live in about a week, and a site of up to five pages in about two weeks. Custom builds get a timeline in the quote before any work starts."
+  },
+  {
+    q: "Do you only work with Gold Coast businesses?",
+    a: "Tide Studio is based on the Gold Coast and mostly works with local cafés, tradies, salons and small businesses, but I also work with businesses across South East Queensland and further afield."
+  },
+  {
     q: "What do you need from me to get started?",
     a: "A 15-minute chat about your business, your logo if you have one, and some photos. I can help with the wording, and if you don't have good photos we'll work out what to use."
   },

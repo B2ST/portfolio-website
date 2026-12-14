@@ -1,0 +1,20 @@
+# Tide Studio
+
+> Tide Studio is a one-person web design studio on the Gold Coast, Queensland, Australia. It builds fast, mobile-friendly websites for cafés, tradies, salons and other local small businesses, at fixed prices.
+
+## Services and prices (AUD)
+
+- Starter website (one page): from $1,100. Mobile-first design, tap to call, map, enquiry form, Google Business Profile setup, local search setup. Live in about a week.
+- Business website (up to 5 pages): from $2,200. Adds help writing the words, photos prepared for the web, online bookings or quote requests, and visitor stats. Live in about two weeks.
+- Custom builds: from $3,500. Online ordering or booking systems, connecting tools like Square, Xero and Fresha, and automating admin.
+- Care plan: $79 per month for hosting, security, backups, monitoring and 30 minutes of changes. Care Plus: $139 per month with priority support.
+- Pay monthly with no upfront cost: $89 per month (one page) or $169 per month (up to five pages), care included, 12-month minimum.
+
+## About
+
+Run by a software engineer with six years of international experience across Australia and Canada, at companies including Entain, Woolworths and Syndio. Clients deal with one person from first chat to launch.
+
+## Contact
+
+- Website and quote form: https://tidestudio.vercel.app/#contact
+- Phone or text: +61 424 182 363
