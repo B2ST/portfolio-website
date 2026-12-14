@@ -9,8 +9,7 @@ export const LINKEDIN = "https://linkedin.com/in/arnav-singh-a91528137";
 // Every "get a quote" action goes to the form in the contact section.
 export const QUOTE_HREF = "#contact";
 
-// Free key from https://web3forms.com, set in .env.local and in Vercel.
+// Free key from https://web3forms.com, set as WEB3FORMS_KEY in Vercel.
 // Without it, the form falls back to opening a pre-filled email.
-export const WEB3FORMS_KEY = import.meta.env.VITE_WEB3FORMS_KEY as
-  | string
-  | undefined;
+export const WEB3FORMS_KEY = (import.meta.env.WEB3FORMS_KEY ||
+  import.meta.env.VITE_WEB3FORMS_KEY) as string | undefined;
