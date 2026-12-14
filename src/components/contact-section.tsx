@@ -209,7 +209,7 @@ export default function ContactSection() {
       </div>
 
       <div className="wrap flex flex-col justify-between gap-2 border-t border-background/15 py-8 pb-24 text-sm text-background/60 sm:flex-row md:pb-8">
-        <p>© {new Date().getFullYear()} {BRAND}</p>
+        <p suppressHydrationWarning>© {new Date().getFullYear()} {BRAND}</p>
         <p>Based on the Gold Coast, Queensland</p>
       </div>
     </section>

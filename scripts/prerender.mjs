@@ -64,7 +64,8 @@ const structuredData = [
             "@type": "UnitPriceSpecification",
             price: toNumber(c.price),
             priceCurrency: "AUD",
-            unitText: "MONTH",
+            unitCode: "MON",
+            unitText: "month",
           },
         })),
       ],
@@ -88,7 +89,8 @@ html = html
   .replace('<div id="root"></div>', `<div id="root">${render()}</div>`)
   .replace(
     "</head>",
-    `  <script type="application/ld+json">${JSON.stringify(structuredData)}</script>\n  </head>`
+    // Escape "<" so the JSON can never close the script tag early.
+    `  <script type="application/ld+json">${JSON.stringify(structuredData).replace(/</g, "\\u003c")}</script>\n  </head>`
   );
 fs.writeFileSync(file, html);
 fs.rmSync(path.join(root, "dist-ssr"), { recursive: true, force: true });

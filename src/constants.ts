@@ -18,7 +18,7 @@ export const PLANS = [
     price: "$2,200",
     blurb: "A full site for businesses that want to look established and win more enquiries.",
     features: [
-      "Up to 5 pages",
+      "Everything in Starter, with up to 5 pages",
       "Help writing the words, photos prepared for the web",
       "Online bookings or quote requests",
       "Local search setup and visitor stats",
@@ -76,7 +76,7 @@ export const STEPS = [
 export const FAQ = [
   {
     q: "How much does a website cost on the Gold Coast?",
-    a: "With Tide Studio, a one-page website starts at $1,100 and a site of up to five pages starts at $2,200, both as fixed prices. Custom work like online ordering or booking systems starts at $3,500. You can also pay monthly instead: $89 a month for a one-page site or $169 a month for up to five pages, with hosting and care included."
+    a: "With Tide Studio, a one-page website starts at $1,100 and a site of up to five pages starts at $2,200, both as fixed prices. Custom work like online ordering or booking systems starts at $3,500. You can also pay monthly instead: $89 a month for a one-page site or $169 a month for up to five pages, with hosting and care included (12-month minimum)."
   },
   {
     q: "How long does it take to build a website?",
@@ -91,12 +91,12 @@ export const FAQ = [
     a: "A 15-minute chat about your business, your logo if you have one, and some photos. I can help with the wording, and if you don't have good photos we'll work out what to use."
   },
   {
-    q: "Do I have to pay for hosting separately?",
-    a: "No. The Care Plan covers hosting, security and backups. If you'd rather host it yourself, I'll hand everything over and you only pay for the build."
+    q: "What does hosting cost?",
+    a: "Hosting is part of the Care plan at $79 a month, which also covers security, backups, monitoring and 30 minutes of changes each month. If you'd rather host it yourself, I'll hand everything over and you only pay for the build."
   },
   {
     q: "Can I change things on the site myself?",
-    a: "Yes. I can set it up so you can update things like your menu, prices or opening hours yourself. On a Care Plan you can also just text me the change."
+    a: "Yes. I can set it up so you can update things like your menu, prices or opening hours yourself. On a Care plan you can also just text me the change."
   },
   {
     q: "I already have a domain or a website. Can you work with that?",
@@ -108,6 +108,6 @@ export const FAQ = [
   },
   {
     q: "What happens if something breaks?",
-    a: "On a Care Plan I monitor the site and fix problems, usually before you notice them. Without one, I'll still fix anything caused by my work for 30 days after launch."
+    a: "On a Care plan I monitor the site and fix problems, usually before you notice them. Without one, I'll still fix anything caused by my work for 30 days after launch."
   }
 ];

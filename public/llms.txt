@@ -5,14 +5,28 @@
 ## Services and prices (AUD)
 
 - Starter website (one page): from $1,100. Mobile-first design, tap to call, map, enquiry form, Google Business Profile setup, local search setup. Live in about a week.
-- Business website (up to 5 pages): from $2,200. Adds help writing the words, photos prepared for the web, online bookings or quote requests, and visitor stats. Live in about two weeks.
+- Business website (up to 5 pages): from $2,200. Everything in Starter, plus help writing the words, photos prepared for the web, online bookings or quote requests, and visitor stats. Live in about two weeks.
 - Custom builds: from $3,500. Online ordering or booking systems, connecting tools like Square, Xero and Fresha, and automating admin.
-- Care plan: $79 per month for hosting, security, backups, monitoring and 30 minutes of changes. Care Plus: $139 per month with priority support.
-- Pay monthly with no upfront cost: $89 per month (one page) or $169 per month (up to five pages), care included, 12-month minimum.
+- Care plan: $79 per month for hosting, security, backups, monitoring and 30 minutes of changes. Care Plus: $139 per month, adding priority support and bigger monthly changes.
+- Pay monthly with no upfront cost: $89 per month (one page) or $169 per month (up to five pages), Care plan included. 12-month minimum, then continue monthly or buy the site outright for $500.
+
+## Add-ons (AUD)
+
+- Extra page: $150
+- Google Business Profile setup: $190
+- Writing your website words: $120 per page
+- Online booking (Fresha, Square, Calendly): $250
+- Online shop, up to 20 products: from $1,800
+- Ongoing local search (SEO): $350 per month
+
+## How it works
+
+- Fixed prices, agreed before work starts. Half upfront, half at launch. Two rounds of changes included.
+- Steps: a free 15-minute chat, a fixed quote, design and build with a live preview link, then launch.
 
 ## About
 
-Run by a software engineer with six years of international experience across Australia and Canada, at companies including Entain, Woolworths and Syndio. Clients deal with one person from first chat to launch.
+Run by a software engineer with six years of international experience across Australia and Canada, at companies including Entain (Ladbrokes), Woolworths and Syndio. Clients deal with one person from first chat to launch.
 
 ## Contact
 

@@ -16,7 +16,7 @@ export default function About() {
               {BRAND_SHORT} is a one-person studio on the Gold Coast. I'm a software
               engineer with six years of international experience across
               Australia and Canada, building software used by hundreds of
-              thousands of people at Entain, Woolworths and Syndio.
+              thousands of people at Entain (Ladbrokes), Woolworths and Syndio.
             </p>
             <p>
               Now I bring that to local businesses. No account managers, no
