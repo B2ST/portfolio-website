@@ -9,25 +9,28 @@
 
   :root {
     --background: 0 0% 100%;
-    --foreground: 209 51% 16%;
+    --foreground: 24 29% 13%;
     --card: 0 0% 100%;
-    --card-foreground: 209 51% 16%;
+    --card-foreground: 24 29% 13%;
     --popover: 0 0% 100%;
-    --popover-foreground: 209 51% 16%;
-    --primary: 209 51% 16%;
+    --popover-foreground: 24 29% 13%;
+    --primary: 196 63% 32%;
     --primary-foreground: 0 0% 100%;
-    --secondary: 153 25% 91%;
-    --secondary-foreground: 209 51% 16%;
-    --muted: 153 20% 96%;
-    --muted-foreground: 203 13% 38%;
-    --accent: 45 88% 57%;
-    --accent-foreground: 209 51% 16%;
+    --secondary: 33 38% 93%;
+    --secondary-foreground: 24 29% 13%;
+    --muted: 33 38% 96%;
+    --muted-foreground: 25 12% 42%;
+    --accent: 30 45% 61%;
+    --accent-foreground: 24 29% 13%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
-    --border: 200 10% 89%;
-    --input: 200 10% 89%;
-    --ring: 209 51% 16%;
-    --radius: 0.5rem;
+    --border: 30 14% 88%;
+    --input: 30 14% 88%;
+    --ring: 196 63% 32%;
+    --radius: 1.25rem;
+    --sand: 33 38% 94%;
+    --mist: 190 30% 94%;
+    --sea: 196 63% 32%;
   }
 
   html {
@@ -37,16 +40,19 @@
 
   body {
     @apply bg-background text-foreground antialiased;
-    font-family: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
-    font-optical-sizing: auto;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter",
+      ui-sans-serif, system-ui, sans-serif;
     font-size: 1.0625rem;
-    line-height: 1.6;
+    line-height: 1.55;
+    letter-spacing: -0.011em;
   }
 
   h1, h2, h3 {
-    line-height: 1.05;
-    letter-spacing: -0.025em;
-    font-weight: 650;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter",
+      ui-sans-serif, system-ui, sans-serif;
+    line-height: 1.07;
+    letter-spacing: -0.03em;
+    font-weight: 600;
   }
 
   ::selection {
@@ -69,19 +75,27 @@
 
 @layer components {
   .wrap {
-    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+    @apply mx-auto w-full max-w-[1080px] px-5 sm:px-8;
   }
 
   .btn {
-    @apply inline-flex items-center justify-center gap-2 rounded-md px-5 py-3 text-base font-medium transition-colors duration-150;
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-base font-medium transition-[background-color,transform] duration-150 active:scale-[0.98];
   }
 
   .btn-solid {
-    @apply btn bg-primary text-primary-foreground hover:bg-[hsl(209_51%_24%)];
+    @apply btn bg-primary text-primary-foreground hover:bg-[hsl(196_63%_26%)];
   }
 
   .btn-line {
     @apply btn border border-foreground/20 hover:border-foreground hover:bg-foreground/[0.03];
+  }
+
+  .chev {
+    @apply inline-flex items-center gap-0.5 text-primary hover:underline underline-offset-4;
+  }
+
+  .tile {
+    @apply overflow-hidden rounded-[1.75rem];
   }
 
   .link {

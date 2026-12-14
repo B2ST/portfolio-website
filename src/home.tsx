@@ -1,10 +1,10 @@
 import NavMenu from "./components/nav-menu";
-import HeroSection from "./components/hero-section";
-import ServicesSection from "./components/services-section";
-import ExperienceSection from "./components/experience-section";
-import SkillsSection from "./components/skills-section";
-import ContactSection from "./components/contact-section";
+import Hero from "./components/v2/hero";
+import Highlights from "./components/v2/highlights";
+import Pricing from "./components/v2/pricing";
+import About from "./components/v2/about";
 import FaqSection from "./components/faq-section";
+import ContactSection from "./components/contact-section";
 import MobileCta from "./components/mobile-cta";
 
 export default function Home() {
@@ -12,11 +12,11 @@ export default function Home() {
     <>
       <NavMenu />
       <main>
-        <HeroSection />
-        <ServicesSection />
+        <Hero />
+        <Highlights />
+        <Pricing />
+        <About />
         <FaqSection />
-        <ExperienceSection />
-        <SkillsSection />
         <ContactSection />
       </main>
       <MobileCta />

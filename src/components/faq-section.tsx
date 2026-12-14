@@ -40,9 +40,9 @@ function Item({ q, a }: { q: string; a: string }) {
 
 export default function FaqSection() {
   return (
-    <section id="faq" className="py-24 md:py-32">
+    <section id="faq" className="bg-[hsl(var(--sand))] py-24 md:py-36">
       <div className="wrap grid gap-10 lg:grid-cols-[1fr_1.6fr] lg:gap-20">
-        <h2 className="text-4xl md:text-5xl">Common questions</h2>
+        <h2 className="text-[clamp(2.5rem,5.5vw,4rem)]">Questions,<br />answered.</h2>
         <ul className="border-t">
           {FAQ.map((f) => (
             <Item key={f.q} {...f} />

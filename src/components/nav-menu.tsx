@@ -1,12 +1,13 @@
 import { AnimatePresence, motion } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
-import { QUOTE_HREF } from "@/lib/contact";
+import { BRAND_SHORT, QUOTE_HREF } from "@/lib/contact";
 
 const LINKS = [
-  { id: "services", label: "Services" },
-  { id: "experience", label: "Experience" },
-  { id: "skills", label: "Skills" },
+  { id: "websites", label: "Websites" },
+  { id: "pricing", label: "Pricing" },
+  { id: "about", label: "About" },
+  { id: "faq", label: "Questions" },
   { id: "contact", label: "Contact" },
 ];
 
@@ -41,13 +42,18 @@ export default function NavMenu() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-50 bg-background/90 backdrop-blur-md transition-shadow duration-200 ${
+      className={`fixed inset-x-0 top-0 z-50 bg-background/75 backdrop-blur-xl backdrop-saturate-150 transition-shadow duration-200 ${
         scrolled ? "shadow-[0_1px_0_hsl(var(--border))]" : ""
       }`}
     >
-      <nav className="wrap flex h-16 items-center justify-between">
-        <a href="#home" className="text-lg font-semibold tracking-tight">
-          Arnav Singh
+      <nav className="wrap flex h-14 items-center justify-between">
+        <a href="#home" className="flex items-center gap-2 text-lg font-semibold tracking-tight">
+          <svg viewBox="0 0 24 24" className="h-6 w-6" aria-hidden="true">
+            <circle cx="16" cy="8" r="4" fill="hsl(var(--accent))" />
+            <path d="M1 16c3-2 6 2 9 0s6-2 8 0 4 1 5 0" fill="none" stroke="hsl(var(--primary))" strokeWidth="2.4" strokeLinecap="round" />
+            <path d="M1 21c3-2 6 2 9 0s6-2 8 0 4 1 5 0" fill="none" stroke="hsl(var(--foreground))" strokeWidth="2.4" strokeLinecap="round" />
+          </svg>
+          {BRAND_SHORT}
         </a>
 
         <div className="hidden items-center gap-1 md:flex">
@@ -55,7 +61,7 @@ export default function NavMenu() {
             <a
               key={l.id}
               href={`#${l.id}`}
-              className="relative px-3 py-2 text-[0.95rem] text-muted-foreground transition-colors hover:text-foreground"
+              className="relative px-3 py-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
             >
               {active === l.id && (
                 <motion.span
@@ -69,7 +75,7 @@ export default function NavMenu() {
               </span>
             </a>
           ))}
-          <a href={QUOTE_HREF} className="btn-solid ml-3 py-2 text-[0.95rem]">
+          <a href={QUOTE_HREF} className="btn-solid ml-3 px-4 py-1.5 text-sm">
             Get a quote
           </a>
         </div>
