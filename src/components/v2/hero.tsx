@@ -42,8 +42,8 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: EASE, delay: 0.1 }}
         >
-          For Gold Coast cafés, tradies and local businesses. Made with care,
-          priced for small business.
+          For Gold Coast cafés, tradies and local businesses. Thoughtfully crafted.
+          Fairly priced.
         </motion.p>
         <motion.div
           className="mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-8"
